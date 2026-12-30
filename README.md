@@ -62,7 +62,7 @@ I keep enterprise Linux systems available, patched and compliant. My work center
 
 ## Certifications
 
-![CKA](https://img.shields.io/badge/CKA-Certified_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![CKA, 2023 to 2026](https://img.shields.io/badge/CKA_%282023%E2%80%932026%29-Certified_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![SCA](https://img.shields.io/badge/SCA-SUSE_Certified_Administrator-0C322C?style=for-the-badge&logo=suse&logoColor=30BA78)
 
 ## Let's connect

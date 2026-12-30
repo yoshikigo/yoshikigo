@@ -2,7 +2,7 @@
 
 # Hi, I'm Henri 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=30BA78&center=true&vCenter=true&width=620&lines=Linux+%2F+SUSE+Engineer;High+Availability+for+SAP+HANA;Security+Hardening+on+SLES+and+RHEL;Kubernetes+with+Rancher+and+RKE2" alt="Linux / SUSE Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=30BA78&center=true&vCenter=true&width=620&lines=Building+AI+agent+workflows;Local+LLMs+with+human+approval;Linux+and+Kubernetes+in+production" alt="Building AI agent workflows" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Henri_Wu-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/henri-wu-423482251/)
 [![Email](https://img.shields.io/badge/Email-yoshikigo97%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yoshikigo97@gmail.com)
@@ -13,9 +13,11 @@
 
 ## About me
 
-I keep enterprise Linux systems available, patched and compliant. My work centers on SUSE: high-availability clusters for SAP, security hardening, and Kubernetes platforms.
+I build AI agent workflows and run them on infrastructure I manage myself. In my homelab, local models do the routine work, stronger models review it, and a person approves anything that matters.
 
-台灣的 Linux / SUSE 工程師，專注於企業級 Linux 基礎架構、SAP 高可用叢集與資安強化。
+By day I am an infrastructure engineer working with SUSE Linux, Rancher and Kubernetes, so I care about what happens after the demo: deployment, monitoring, failure handling and cost.
+
+白天是 SUSE Linux 與 Kubernetes 基礎架構工程師，業餘在 homelab 打造能實際運作的 AI agent 工作流。
 
 **Highlight:** day-to-day operations for Rancher and around **700 VMs**.
 
@@ -23,20 +25,25 @@ I keep enterprise Linux systems available, patched and compliant. My work center
 
 | Area | What I do |
 |:--|:--|
-| 🔁 **High availability** | SUSE HAE / Pacemaker clusters, SBD fencing, SAP HANA System Replication, SAP NetWeaver ASCS/ERS |
-| 🔒 **Security and compliance** | STIG-style hardening on SLES and RHEL, audit scripting in Bash, FIPS mode, SSH and PAM |
-| 📦 **Systems management** | SUSE Multi-Linux Manager, patch repositories, LVM storage |
-| ☸️ **Kubernetes** | Rancher and RKE2 on vSphere |
-| 🌐 **Data center networking** | NIC bonding and tuning, troubleshooting with tcpdump and Wireshark |
+| 🤖 **Agent workflows** | Draft and review loops between local models and Claude, model routing by difficulty, human approval steps |
+| 📏 **Evaluation and tracing** | Fixed test sets scored by code, before-and-after comparisons, Langfuse traces, Prometheus metrics |
+| 🧠 **Local AI** | Ollama, speech recognition and vision models on my own GPUs, with fallbacks when a model is down |
+| ☸️ **Platforms** | Rancher and RKE2 on vSphere, Podman Quadlet, SUSE Multi-Linux Manager |
+| 🔒 **Security** | STIG-style hardening on SLES and RHEL, audit scripting in Bash |
 
 ## Tech stack
+
+**AI**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-4A5568?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
 **Systems**
 
 ![SUSE](https://img.shields.io/badge/SUSE-0C322C?style=for-the-badge&logo=suse&logoColor=30BA78)
 ![Red Hat](https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
-![SAP HANA](https://img.shields.io/badge/SAP_HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-![Pacemaker](https://img.shields.io/badge/Pacemaker-4A5568?style=for-the-badge)
 
 **Containers and virtualization**
 
@@ -50,24 +57,27 @@ I keep enterprise Linux systems available, patched and compliant. My work center
 
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 
 ## Featured projects
 
 | Project | What it is |
 |:--|:--|
+| 🖨️ [**3d_printing_ai_workflow**](https://github.com/yoshikigo/3d_printing_ai_workflow) | Turns a 3D model or a text description into a finished print. A local model proposes settings, Claude reviews them, and I approve every print. Includes evals and layered camera checks. |
 | 🎙️ [**speakr-stack**](https://github.com/yoshikigo/speakr-stack) | Self-hosted meeting transcription on a local GPU, with 3 speech models covering Taiwanese Mandarin and Taiwanese. Runs on rootless Podman Quadlet. |
 | 📈 [**finance-terminal**](https://github.com/yoshikigo/finance-terminal) | Self-hosted market dashboard for Taiwan and US stocks. 9 container images on a single Linux host, with all LLMs running locally by default. |
+| 🎤 [**asr_karaoke_machaine**](https://github.com/yoshikigo/asr_karaoke_machaine) | Self-hosted karaoke pipeline: vocal separation, speech recognition and word-level lyric alignment on a local GPU. |
 | 🩹 [**SUSE-Patches-Collector**](https://github.com/yoshikigo/SUSE-Patches-Collector) | Exports important and critical SUSE patches to Excel. Fork of [jtr860830's project](https://github.com/jtr860830/SUSE-Patches-Collector), with my own scripts added. |
 
 ## Certifications
 
+[![SCDS](https://img.shields.io/badge/SCDS-SUSE_Multi--Linux_Manager-FE7C3F?style=for-the-badge&logo=suse&logoColor=white)](https://badges.suse.com/190f4d16-5407-4c7f-8933-0ffa5ccc9f9d)
 ![CKA, 2023 to 2026](https://img.shields.io/badge/CKA_%282023%E2%80%932026%29-Certified_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![SCA](https://img.shields.io/badge/SCA-SUSE_Certified_Administrator-0C322C?style=for-the-badge&logo=suse&logoColor=30BA78)
 
 ## Let's connect
 
-Happy to talk about SUSE, SAP high availability, Linux hardening, or self-hosting with Podman. Reach me on [LinkedIn](https://www.linkedin.com/in/henri-wu-423482251/) or at [yoshikigo97@gmail.com](mailto:yoshikigo97@gmail.com).
+Happy to talk about agent workflows, evaluating LLMs, local models, or running all of it on Linux and Kubernetes. Reach me on [LinkedIn](https://www.linkedin.com/in/henri-wu-423482251/) or at [yoshikigo97@gmail.com](mailto:yoshikigo97@gmail.com).
 
 <div align="center">
 

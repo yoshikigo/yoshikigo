@@ -13,11 +13,11 @@
 
 ## About me
 
-I build AI agent workflows and run them on infrastructure I manage myself. In my homelab, local models do the routine work, stronger models review it, and a person approves anything that matters.
+I build AI agent workflows and run them on infrastructure I manage myself. In my proof-of-concept (PoC) projects, local models do the routine work, stronger models review it, and a person approves anything that matters.
 
 By day I am an infrastructure engineer working with SUSE Linux, Rancher and Kubernetes, so I care about what happens after the demo: deployment, monitoring, failure handling and cost.
 
-白天是 SUSE Linux 與 Kubernetes 基礎架構工程師，業餘在 homelab 打造能實際運作的 AI agent 工作流。
+白天是 SUSE Linux 與 Kubernetes 基礎架構工程師，業餘用 PoC 專案打造能實際運作的 AI agent 工作流。
 
 **Highlight:** day-to-day operations for Rancher and around **700 VMs**.
 
@@ -64,6 +64,8 @@ By day I am an infrastructure engineer working with SUSE Linux, Rancher and Kube
 | Project | What it is |
 |:--|:--|
 | 🖨️ [**3d_printing_ai_workflow**](https://github.com/yoshikigo/3d_printing_ai_workflow) | Turns a 3D model or a text description into a finished print. A local model proposes settings, Claude reviews them, and I approve every print. Includes evals and layered camera checks. |
+| 🍱 [**food-photo-agent**](https://github.com/yoshikigo/food-photo-agent) | A local vision model estimates calories from a meal photo and Claude reviews it. Corrections feed the next estimate, and reviews drop to spot checks once the local model is close enough. |
+| 🖥️ [**ai-ops-monitor**](https://github.com/yoshikigo/ai-ops-monitor) | One-page monitor for a Linux AI host, with a read-only assistant that queries Prometheus itself before it answers. |
 | 🎙️ [**speakr-stack**](https://github.com/yoshikigo/speakr-stack) | Self-hosted meeting transcription on a local GPU, with 3 speech models covering Taiwanese Mandarin and Taiwanese. Runs on rootless Podman Quadlet. |
 | 📈 [**finance-terminal**](https://github.com/yoshikigo/finance-terminal) | Self-hosted market dashboard for Taiwan and US stocks. 9 container images on a single Linux host, with all LLMs running locally by default. |
 | 🎤 [**asr_karaoke_machine**](https://github.com/yoshikigo/asr_karaoke_machine) | Self-hosted karaoke pipeline: vocal separation, speech recognition and word-level lyric alignment on a local GPU. |

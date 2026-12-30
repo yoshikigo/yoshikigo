@@ -66,7 +66,7 @@ By day I am an infrastructure engineer working with SUSE Linux, Rancher and Kube
 | 🖨️ [**3d_printing_ai_workflow**](https://github.com/yoshikigo/3d_printing_ai_workflow) | Turns a 3D model or a text description into a finished print. A local model proposes settings, Claude reviews them, and I approve every print. Includes evals and layered camera checks. |
 | 🎙️ [**speakr-stack**](https://github.com/yoshikigo/speakr-stack) | Self-hosted meeting transcription on a local GPU, with 3 speech models covering Taiwanese Mandarin and Taiwanese. Runs on rootless Podman Quadlet. |
 | 📈 [**finance-terminal**](https://github.com/yoshikigo/finance-terminal) | Self-hosted market dashboard for Taiwan and US stocks. 9 container images on a single Linux host, with all LLMs running locally by default. |
-| 🎤 [**asr_karaoke_machaine**](https://github.com/yoshikigo/asr_karaoke_machaine) | Self-hosted karaoke pipeline: vocal separation, speech recognition and word-level lyric alignment on a local GPU. |
+| 🎤 [**asr_karaoke_machine**](https://github.com/yoshikigo/asr_karaoke_machine) | Self-hosted karaoke pipeline: vocal separation, speech recognition and word-level lyric alignment on a local GPU. |
 | 🩹 [**SUSE-Patches-Collector**](https://github.com/yoshikigo/SUSE-Patches-Collector) | Exports important and critical SUSE patches to Excel. Fork of [jtr860830's project](https://github.com/jtr860830/SUSE-Patches-Collector), with my own scripts added. |
 
 ## Certifications
